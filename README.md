@@ -18,5 +18,8 @@ Every push and pull request runs GitHub Actions. It checks out the code and buil
 - Fixing YAML spacing, capitals and line endings
 - Using branches and pull requests
 
+## Jenkins Pipeline
+- I added a Jenkins Pipeline stage that checks my Python application for syntax erros, diagnosed the missing Python runtime from console output, installed in the Jenkins container, and verified the building passed.
+
 
 
