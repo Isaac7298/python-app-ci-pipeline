@@ -6,5 +6,9 @@ pipeline {
         checkout scm
       }
     }
-  }
+    stage('Check Python Files') {
+       steps{
+        sh 'python3 -m py_compile app.py'}
+    }
+}
 }
