@@ -20,6 +20,7 @@ Every push and pull request runs GitHub Actions. It checks out the code and buil
 
 ## Jenkins Pipeline
 - I added a Jenkins Pipeline stage that checks my Python application for syntax erros, diagnosed the missing Python runtime from console output, installed in the Jenkins container, and verified the building passed.
+I added a simple home page test and Jenkins Run Tests stage. Jenkins installs the tools and runs the test automatically.
 
 
 
